@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bootstrap Site</title>
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/5.0.0-alpha1/css/bootstrap.min.css" integrity="sha384-r4NyP46KrjDleawBgD5tp8Y7UzmLA05oM1iAEQ17CSuDqnUK2+k9luXQOfXJCJ4I" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js" integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo" crossorigin="anonymous"></script>
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/5.0.0-alpha1/js/bootstrap.min.js" integrity="sha384-oesi62hOLfzrys4LxRF63OJCXdXDipiYWBnvTl9Y9/TRlw5xlKIEHpNyvvDShgf/" crossorigin="anonymous"></script>
+</head>
+<body>
+
+        <nav class="navbar navbar-dark sticky-top bg-dark flex-md-nowrap p-0 shadow">
+        <a class="navbar-brand col-md-3 col-lg-2 mr-0 px-3" href="#">CAT Guatemala</a>
+        <button class="navbar-toggler position-absolute d-md-none collapsed" type="button" data-toggle="collapse"
+        data-target="#sidebarMenu" aria-controls="sidebarMenu" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+        </button>
+        
+        <ul class="navbar-nav px-3">
+        <li class="nav-item text-nowrap">
+            <a class="nav-link" href="../index.html">Sign out</a>
+        </li>
+        </ul>
+    </nav>
+    <main>
+    <div>
+        <h1>Listado de productos</h1>    
+    </div>
+    <section class="container">  
+        <table class="table table-hover">
+  
+        <thead>
+        <tr>
+            <th scope="col">#</th>
+            <th scope="col">Producto</th>
+            <th scope="col">Categoría</th>
+            <th scope="col">Cantidad</th>
+            <th scope="col">Precio Unitario</th>
+            <th scope="col">Total</th>
+            <th scope="col">Estado</th>
+        </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <th scope="row">1</th>
+                <td>Bota Founder WP</td>
+                <td>Botas</td>
+                <td>2</td>
+                <td>Q. 699.99</td>
+                <td>Q. 1,399.98</td>
+                <td><span class="badge bg-success">Entregado</span></td>
+            </tr>
+            <tr>
+                <th scope="row">2</th>
+                <td>Bota Levitate 2.0 WP</td>
+                <td>Botas</td>
+                <td>1</td>
+                <td>Q. 899.99</td>
+                <td>Q. 899.99</td>
+                <td><span class="badge bg-warning text-dark">En camino</span></td>
+            </tr>
+            <tr>
+                <th scope="row">3</th>
+                <td>Pantalón Cargo Operator</td>
+                <td>Ropa</td>
+                <td>3</td>
+                <td>Q. 399.99</td>
+                <td>Q. 1,199.97</td>
+                <td><span class="badge bg-success">Entregado</span></td>
+            </tr>
+            <tr>
+                <th scope="row">4</th>
+                <td>Gorra Trucker CAT</td>
+                <td>Accesorios</td>
+                <td>1</td>
+                <td>Q. 149.99</td>
+                <td>Q. 149.99</td>
+                <td><span class="badge bg-danger">Cancelado</span></td>
+            </tr>
+            <tr>
+                <th scope="row">5</th>
+                <td>Mochila CAT Millenial Classic</td>
+                <td>Accesorios</td>
+                <td>2</td>
+                <td>Q. 299.99</td>
+                <td>Q. 599.98</td>
+                <td><span class="badge bg-warning text-dark">En camino</span></td>
+            </tr>
+        </tbody>
+
+        </table>
+    </section>
+    </main>
+</body>
+</html>
